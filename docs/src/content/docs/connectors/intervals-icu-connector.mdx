@@ -32,7 +32,7 @@ Add this alongside the `app` and `daemon` services in your
 ```yaml title="docker-compose.yml"
   # Pulls activities out of Intervals.icu into the watch folder.
   intervals-connector:
-    image: ghcr.io/toastienergy/intervals.icu-connector:latest
+    image: ghcr.io/dreeveapp/dreeve-intervals.icu-connector:latest
     container_name: dreeve-intervals-connector
     restart: unless-stopped
     env_file: ./.env
